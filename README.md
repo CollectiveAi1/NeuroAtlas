@@ -7,6 +7,8 @@ artificial neural network thrown in as a non-biological control.
 Every brain is generated procedurally in [three.js](https://threejs.org/). No model files, no
 textures, no backend, no API keys. The whole lab is a static bundle.
 
+**Live: [neuroatlas-rose.vercel.app](https://neuroatlas-rose.vercel.app)**
+
 ---
 
 ## What it does
