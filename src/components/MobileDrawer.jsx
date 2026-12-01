@@ -10,7 +10,7 @@ import { X } from 'lucide-react';
  */
 export default function MobileDrawer({ side = 'left', title, onClose, hideAt = 'md', children }) {
   const isLeft = side === 'left';
-  const hideClass = hideAt === 'lg' ? 'lg:hidden' : 'md:hidden';
+  const hideClass = { lg: 'lg:hidden', xl: 'xl:hidden' }[hideAt] ?? 'md:hidden';
 
   return (
     <motion.aside

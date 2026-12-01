@@ -71,7 +71,7 @@ export default function Header({
           onClick={onToggleRight}
           aria-expanded={rightOpen}
           aria-label={rightOpen ? 'Close telemetry' : 'Open telemetry'}
-          className="focus-ring rounded-xl border border-white/10 bg-white/5 p-2 text-white/70 transition-colors hover:bg-white/15 lg:hidden"
+          className="focus-ring rounded-xl border border-white/10 bg-white/5 p-2 text-white/70 transition-colors hover:bg-white/15 xl:hidden"
         >
           {rightOpen ? <X size={16} /> : <Menu size={16} />}
         </button>

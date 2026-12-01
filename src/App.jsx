@@ -31,7 +31,8 @@ const MISSION_BY_ID = MISSIONS.reduce((acc, m) => ({ ...acc, [m.id]: m }), {});
 
 export default function App() {
   const reducedMotion = useReducedMotion();
-  const isCompact = useMediaQuery('(max-width: 1023px)');
+  // Below 1280px the two rails leave too little room for an expanded control stack.
+  const isCompact = useMediaQuery('(max-width: 1279px)');
   const sceneRef = useRef(null);
   const stimulusTimer = useRef(null);
 
@@ -253,7 +254,7 @@ export default function App() {
         title="Brain Telemetry"
         icon={Activity}
         badge={activeSpecies.clade}
-        className="custom-scrollbar min-h-0 lg:flex-1 lg:overflow-y-auto"
+        className="custom-scrollbar min-h-0 xl:flex-1 xl:overflow-y-auto"
       >
         <TelemetryPanel
           species={activeSpecies}
@@ -436,7 +437,7 @@ export default function App() {
           )}
         </section>
 
-        <aside className="hidden w-80 shrink-0 flex-col space-y-5 lg:flex">{rightPanel}</aside>
+        <aside className="hidden w-80 shrink-0 flex-col space-y-5 xl:flex">{rightPanel}</aside>
 
       </main>
 
@@ -450,7 +451,7 @@ export default function App() {
 
       <AnimatePresence>
         {rightOpen && (
-          <MobileDrawer side="right" title="Telemetry & Guide" hideAt="lg" onClose={() => setRightOpen(false)}>
+          <MobileDrawer side="right" title="Telemetry & Guide" hideAt="xl" onClose={() => setRightOpen(false)}>
             {rightPanel}
           </MobileDrawer>
         )}

@@ -14,7 +14,7 @@ function Pill({ active, activeClass, onClick, icon: Icon, children, title }) {
       onClick={onClick}
       title={title}
       aria-pressed={active}
-      className={`focus-ring flex w-full items-center gap-2 rounded-2xl border px-3 py-2.5 text-[9px] font-bold uppercase tracking-wider backdrop-blur-md transition-all sm:text-[10px] lg:gap-2.5 lg:px-4 lg:py-3 ${
+      className={`focus-ring flex w-full items-center gap-2 rounded-2xl border px-3 py-2.5 text-[9px] font-bold uppercase tracking-wider backdrop-blur-md transition-all sm:text-[10px] xl:gap-2.5 xl:px-4 xl:py-3 ${
         active ? activeClass : 'border-white/15 bg-black/60 text-white/80 hover:bg-white/10'
       }`}
     >
@@ -36,7 +36,7 @@ export default function ViewportControls({
   onReset,
 }) {
   return (
-    <div className="pointer-events-auto absolute bottom-20 right-3 z-20 flex w-[10.5rem] flex-col items-end gap-2 sm:w-[12rem] lg:bottom-24 lg:right-7 lg:w-[16rem] lg:gap-2.5">
+    <div className="pointer-events-auto absolute bottom-20 right-3 z-20 flex w-[10.5rem] flex-col items-end gap-2 sm:w-[12rem] xl:bottom-24 xl:right-7 xl:w-[16rem] xl:gap-2.5">
       <Pill
         active={neuralMode}
         activeClass="border-cyan-300 bg-cyan-500/90 text-slate-950 shadow-lg"

@@ -15,14 +15,14 @@ export default function StimulusTray({ species, activeId, onFire, compact }) {
   const [open, setOpen] = useState(!compact);
 
   return (
-    <div className="pointer-events-auto absolute bottom-20 left-3 z-20 w-[11.5rem] sm:w-[13rem] lg:bottom-24 lg:left-7 lg:w-[15rem]">
+    <div className="pointer-events-auto absolute bottom-20 left-3 z-20 w-[11.5rem] sm:w-[13rem] xl:bottom-24 xl:left-7 xl:w-[15rem]">
       <AnimatePresence initial={false}>
         {open && (
           <motion.div
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 10 }}
-            className="mb-2 rounded-2xl border border-white/10 bg-black/80 p-3 backdrop-blur-xl lg:rounded-3xl lg:p-3.5"
+            className="mb-2 rounded-2xl border border-white/10 bg-black/80 p-3 backdrop-blur-xl xl:rounded-3xl xl:p-3.5"
           >
             <div className="space-y-1.5">
               {STIMULI.map((stimulus) => {
@@ -66,7 +66,7 @@ export default function StimulusTray({ species, activeId, onFire, compact }) {
                 );
               })}
             </div>
-            <p className="mt-2.5 hidden text-[10px] leading-relaxed text-white/40 lg:block">
+            <p className="mt-2.5 hidden text-[10px] leading-relaxed text-white/40 xl:block">
               Latencies are modelled order-of-magnitude figures, scaled per taxon.
             </p>
           </motion.div>
